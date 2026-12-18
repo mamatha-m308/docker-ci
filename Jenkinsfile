@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5000"
-        IMAGE_NAME = "anil-demo-app"
+        REGISTRY = "localhost:8888"
+        IMAGE_NAME = "registry"
     }
 
     stages {
